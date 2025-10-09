@@ -5,8 +5,9 @@
   list-style: none;
 }
 
-.ul {
-  list-style-type: square;
+ul {
+  list-style-type: disc;
+  padding-left: 20px;
 }
 
 :root {
@@ -26,17 +27,17 @@
 }
 
 .light-mode {
-  --color-primary: #EAEAEA;
-  --color-secondary: #27ae5fd1;
+  --color-primary: #ffffff;
+  --color-secondary: #259456;
   --color-white: #000000;
-  --color-black: #FFFFFF;
+  --color-black: #ffffff;
   --color-grey0: #f8f8f8;
   --color-grey-1: #6c7983;
   --color-grey-2: #000000;
   --color-grey-3: #836c6c;
   --color-grey-4: #ffffff;
   /* --color-grey-5: 	#b5b3b3; */
-  --color-grey-5: 	#F5F5F5;
+  --color-grey-5: 	#e8ecef;
   --color-grey-6: #12181b;
 }
 
@@ -355,6 +356,9 @@ section {
 .about-stats .progress-bars .progress-bar .progress-con .progress .sqlDev {
   width: 80%;
 }
+.about-stats .progress-bars .progress-bar .progress-con .progress .Snowflake {
+  width: 80%;
+}
 .about-stats .progress-bars .progress-bar .progress-con .progress .sql {
   width: 60%;
 }
@@ -377,6 +381,14 @@ section {
 .about-stats .progress-bars .progress-bar .progress-con .progress .kanban {
   width: 80%;
 }
+/* CLOUD */
+.about-stats .progress-bars .progress-bar .progress-con .progress .aws {
+  width: 60%;
+}
+.about-stats .progress-bars .progress-bar .progress-con .progress .mainframe {
+  width: 70%;
+}
+
 /* MÁS HERRAMIENTAS */
 .about-stats .progress-bars .progress-bar .progress-con .progress .linux {
   width: 80%;
@@ -693,6 +705,8 @@ section {
 .contact-content-con .left-contact .contact-icon {
   display: flex;
   margin-top: 2rem;
+  justify-content: center;
+  gap: 15px; 
 }
 .contact-content-con .left-contact .contact-icon a {
   display: flex;
