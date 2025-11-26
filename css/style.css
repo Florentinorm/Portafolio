@@ -91,12 +91,13 @@ ul {
 }
 
 .section-title {
-    text-align: center;
-    margin-bottom: 4rem;
+    width: fit-content;
+    margin: 0 auto 4rem auto;
+    /* centra con márgenes */
     position: relative;
-    display: inline-block;
-    left: 50%;
-    transform: translateX(-50%);
+    text-align: center;
+    display: block;
+    /* clave */
 }
 
 .section-title::after {
@@ -109,6 +110,7 @@ ul {
     background: var(--primary-color);
     border-radius: 2px;
 }
+
 
 .btn {
     display: inline-block;
